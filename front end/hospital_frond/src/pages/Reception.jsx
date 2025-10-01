@@ -75,7 +75,7 @@ function Reception() {
       setLoading(true);
       const token = getToken();
       
-      const res = await fetch("http://localhost:5000/api/patients/", {
+      const res = await fetch("https://hospital-administration-backend.onrender.com/api/patients/", {
         headers: {
           "Authorization": `Bearer ${token}`,
           "Content-Type": "application/json"
@@ -164,7 +164,7 @@ function Reception() {
         emergencyContact: newPatient.emergencyContact
       };
 
-      const res = await fetch("http://localhost:5000/api/patients/", {
+      const res = await fetch("https://hospital-administration-backend.onrender.com/api/patients/", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -249,7 +249,7 @@ function Reception() {
         emergencyContact: newPatient.emergencyContact
       };
 
-      const res = await fetch(`http://localhost:5000/api/patients/${selectedPatient._id}`, {
+      const res = await fetch(`https://hospital-administration-backend.onrender.com/api/patients/${selectedPatient._id}`, {
         method: "PUT",
         headers: {
           "Content-Type": "application/json",
@@ -299,7 +299,7 @@ function Reception() {
         setLoading(true);
         const token = getToken();
         
-        const res = await fetch(`http://localhost:5000/api/patients/${patientId}`, {
+        const res = await fetch(`https://hospital-administration-backend.onrender.com/api/patients/${patientId}`, {
           method: "DELETE",
           headers: {
             "Authorization": `Bearer ${token}`,
