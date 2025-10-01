@@ -47,7 +47,7 @@ function Admin() {
   const fetchUsers = async () => {
     try {
       const token = sessionStorage.getItem("token");
-      const res = await fetch("http://localhost:5000/api/users/", {
+      const res = await fetch("https://hospital-administration-backend.onrender.com/api/users/", {
         headers: {
           "Authorization": `Bearer ${token}`,
         },
@@ -69,7 +69,7 @@ function Admin() {
       setSuccess("");
 
       const token = sessionStorage.getItem("token");
-      const res = await fetch("http://localhost:5000/api/users/", {
+      const res = await fetch("https://hospital-administration-backend.onrender.com/api/users/", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -101,7 +101,7 @@ function Admin() {
     if (window.confirm("Are you sure you want to delete this user?")) {
       try {
         const token = sessionStorage.getItem("token");
-        const res = await fetch(`http://localhost:5000/api/users/${userId}`, {
+        const res = await fetch(`https://hospital-administration-backend.onrender.com/api/users/${userId}`, {
           method: "DELETE",
           headers: {
             "Authorization": `Bearer ${token}`,
